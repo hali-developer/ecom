@@ -1,0 +1,73 @@
+/* =========================
+    LOGIN
+=========================*/
+.section-box {margin-block: 60px;}
+.section-box.container {max-width: 1134px;}
+.section-box h3 {font-size: var(--fs-lg, 32px); line-height: 41px; font-weight: 700;}
+.section-box p {color: var(--_c-card-p); line-height: 24px;}
+.form-register {width: 100%; max-width: 542px; margin-top: 30px;}
+.form-group {margin-bottom: 22px;}
+.form-group label {display: block; font-size: var(--fs-2xs, 14px); line-height: 20px; font-weight: 500; margin-bottom: 5px; color: var(--_c-date-time);}
+.form-control {padding: 14px 20px;font-size: var(--fs-base, 16px); line-height: 1.5; border: 1px solid var(--_c-modal-br); border-radius: 4px;}
+.checkbox-forget {display: flex; justify-content: space-between; align-items: center;}
+.checkbox-forget .form-group {margin-bottom: 0;}
+.form-control::placeholder {color: var(--_c-placeholder);}
+.checkbox-forget .checkbox {display: flex; align-items: center; justify-content: start; gap: 5px; font-weight: 400; font-size: var(--fs-2xs, 14px); line-height: 18px; color: var(--_c-card-p); margin-bottom: 0;}
+.checkagree {width: fit-content;}
+.checkbox-forget .forget-password {font-size: var(--fs-2xs, 14px); line-height: 18px; color: var(--_c-card-p); transition: color var(--trans-3);}
+.checkbox-forget .forget-password:hover {color: var(--_c-hover);}
+.section-box .btn__secondary {width: 100%; background: unset; background-color: var(--c-primary); border: 1px solid var(--_c-card-p); margin-top: 22px;}
+.section-box .btn__secondary:hover {background-color: #fff; color: var(--c-primary);}
+.new-account {margin-top: 20px; display: flex;}
+.new-account span {color: var(--_c-card-p); font-size: var(--fs-2xs, 14px); line-height: 18px}
+.new-account a {color: var(--c-primary); font-weight: 500; font-size: var(--fs-2xs, 14px); line-height: 18px; text-decoration: none;}
+
+/* =========================
+    REGISTER
+=========================*/
+.register-wrapper {display: flex; align-items: start; justify-content: center; gap: 24px; margin-top: 30px;}
+.register-wrapper .form-register {margin-top: 0 !important;}
+.register-wrapper > * {width: 100%;}
+.register-wrapper .img-box img {border-radius: 4px; margin-top: 20px;}
+
+@media only screen and (max-width: 1200px) {
+    /* LOGIN */
+    .section-box {margin-block: 30px;}
+    .section-box.container {max-width: var(--container-size-md, 930px);} 
+    .section-box h3 {font-size: var(--fs-md, 28px); line-height: 31px; margin-top: 34px;}
+    .section-box p {line-height: 20px;}
+    .form-register {margin-top: 20px;}
+    .form-group {margin-bottom: 15px;}
+    .form-control {padding: 8px 14px;}
+    .section-box .btn__secondary {margin-top: 15px;}
+    /* REGISTER */
+    .register-wrapper {gap: 12px; margin-top: 20px;}
+}
+
+@media only screen and (max-width: 992px) {
+    /* LOGIN */
+    .section-box {margin-block: 15px;}
+    .section-box.container {max-width: var(--container-size-sm, 720px);}   
+    .section-box h3 {font-size: var(--fs-sm, 24px); line-height: 28px; margin-top: 14px;}
+    .form-register {margin-top: 15px;}
+    .form-group {margin-bottom: 10px;}
+    .section-box .btn__secondary {margin-top: 10px;}
+    .new-account {margin-top: 12px;}
+    .form-control {font-size: var(--fs-2xs, 14px);}
+    /* REGISTER */
+    .register-wrapper {gap: 8px; margin-top: 15px;}
+}
+
+@media only screen and (max-width: 768px) {
+    /* LOGIN */
+    .section-box.container {max-width: var(--container-size-xs, 540px);}
+    /* REGISTER */
+    .register-wrapper {flex-direction: column;}
+    .register-wrapper .img-box {display: none;}
+    .register-wrapper .img-box img {margin-top: 0;} 
+}
+
+@media only screen and (max-width: 476px) {
+    /* LOGIN */
+    .section-box h3 {font-size: var(--fs-xs, 20px); line-height: 24px;}
+}

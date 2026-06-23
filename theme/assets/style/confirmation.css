@@ -1,0 +1,72 @@
+.confirmation-page .wrapper {display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; align-items: start;}
+.confirmation-page .confirmation-box, .confirmation-page .right-col {padding: 20px; border: 1px solid var(--_c-modal-br); border-radius: 4px;}
+.confirmation-page .confirmation-box {text-align: center;}
+.confirmation-page .success-icon {margin-bottom: 12px;}
+.confirmation-page .success-icon img {filter: var(--filter-success);}
+.confirmation-page .confirmation-box h2 {display: flex; align-items: center; justify-content: center; gap: 8px; font-size: var(--fs-sm, 24px); font-weight: 700; color: var(--_c-success); margin-bottom: 10px;}
+.confirmation-page .confirmation-box h2 img {filter: var(--filter-success);}
+.confirmation-page .confirm-text {max-width: 520px; margin-inline: auto; color: var(--_c-card-p); line-height: 24px; margin-bottom: 25px;}
+.confirmation-page .order-info {display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px;}
+.confirmation-page .info-item {display: flex; justify-content: space-between; align-items: center; padding: 12px; border: 1px solid var(--_c-modal-br); border-radius: 4px;}
+.confirmation-page .info-item span {font-size: var(--fs-2xs, 14px); color: var(--_c-card-p);}
+.confirmation-page .info-item h6 {font-size: var(--fs-base, 16px); font-weight: 700; color: var(--c-primary);}
+.confirmation-page .info-item .success {color: var(--_c-success);}
+.confirmation-page .ship-box {text-align: left; padding: 15px; border: 1px solid var(--_c-modal-br); border-radius: 4px; margin-bottom: 20px;}
+.confirmation-page .ship-box h5 {font-size: var(--fs-base, 16px); font-weight: 700; color: var(--c-heading); margin-bottom: 10px;}
+.confirmation-page .ship-box p {line-height: 24px; color: var(--c-primary);}
+.confirmation-page .price-summary {padding: 15px; border: 1px solid var(--_c-modal-br); border-radius: 4px; margin-bottom: 25px;}
+.confirmation-page .price-summary > div {display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;}
+.confirmation-page .price-summary > div:last-child {margin-bottom: 0;}
+.confirmation-page .price-summary span {color: var(--_c-card-p);}
+.confirmation-page .price-summary h6 {font-size: var(--fs-base, 16px); font-weight: 700; color: var(--c-primary);}
+.confirmation-page .total-row {padding-top: 10px; border-top: 1px solid var(--_c-modal-br);}
+.confirmation-page .total-row span {font-weight: 700; color: var(--c-heading);}
+.confirmation-page .total-row h4 {font-size: var(--fs-xs, 20px); font-weight: 700;}
+.confirmation-page .btn-wrapper {display: flex; justify-content: center; gap: 12px;}
+.confirmation-page .btn-wrapper .quick__btn {width: fit-content; background: var(--c-primary); color: #fff;}
+.confirmation-page .btn-wrapper .quick__btn:hover {background: transparent; color: var(--c-primary);}
+.confirmation-page .right-col > :first-child {font-size: var(--fs-base, 16px); font-weight: 700; line-height: 24px; margin-bottom: 20px;}
+.confirmation-page .item-wishlist {display: flex; align-items: center; justify-content: center; padding: 15px; border: 1px solid var(--_c-modal-br); border-radius: 4px; margin-bottom: 10px;}
+.confirmation-page .item-wishlist:last-of-type {margin-bottom: 0;}
+.confirmation-page .product-wishlist {width: 76%; display: flex; align-items: center; justify-content: start;}
+.confirmation-page .product-img {width: 130px; display: flex; align-items: center; justify-content: center; flex: none; padding: 5px; margin-right: 15px;}
+.confirmation-page .product-info {display: flex; align-items: start; justify-content: center; flex-direction: column; padding-right: 15px;}
+.confirmation-page .product-info .product-title {margin-bottom: 5px;}
+.confirmation-page .product-title > :first-child {font-size: var(--fs-base, 16px); line-height: 18px; font-weight: 700; color: var(--c-primary);}
+.confirmation-page .rating {display: flex; align-items: center; justify-content: start;}
+.confirmation-page .rating .review-num {font-size: var(--fs-3xs, 12px); line-height: 18px; color: var(--_c-card-p);}
+.confirmation-page .product-quantity {width: 12%; font-size: var(--fs-xs, 20px); font-weight: 700; line-height: 26px; text-align: center; color: var(--_c-card-p);}
+.confirmation-page .product-price {width: 12%; font-size: var(--fs-xs, 20px); font-weight: 700; line-height: 28px; text-align: center;}
+
+@media only screen and (max-width: 1200px) {
+    .confirmation-page .right-col, .confirmation-page .confirmation-box {padding: 14px;}
+    .confirmation-page .right-col > :first-child {margin-bottom: 12px;}
+    .confirmation-page .item-wishlist {padding: 10px;}
+    .confirmation-page .product-img {width: 100px; margin-right: 5px;}
+    .confirmation-page .product-info {padding-right: 6px;}
+    .confirmation-page .product-title > :first-child {font-size: var(--fs-2xs, 14px);}
+    .confirmation-page .ship-box {padding: 8px;}
+    .confirmation-page .order-info {margin-bottom: 12px;}
+    .confirmation-page .product-quantity, .confirmation-page .product-price {font-size: var(--fs-base, 16px);}
+    .confirmation-page .ship-box {margin-bottom: 12px;}
+    .confirmation-page .price-summary {margin-bottom: 14px;}
+    .confirmation-page .info-item {padding: 8px;}
+}
+
+@media only screen and (max-width: 992px) {
+    .confirmation-page .wrapper {grid-template-columns: 1fr; gap: 12px;}
+}
+
+@media only screen and (max-width: 576px) {
+    .confirmation-page .product-title > :first-child {font-size: var(--fs-3xs, 12px);}
+    .confirmation-page .product-quantity, .confirmation-page .product-price {font-size: var(--fs-2xs, 14px);}
+}
+
+@media only screen and (max-width: 424px) {
+    .confirmation-page .item-wishlist {flex-wrap: wrap; justify-content: start;}
+    .confirmation-page .product-wishlist {order: 1; width: 100%;}
+    .confirmation-page .product-quantity {order: 2; width: 23%;}
+    .confirmation-page .product-price {order: 3; width: 23%;}
+    .confirmation-page .product-quantity, .confirmation-page .product-price {width: 25%;}
+    .confirmation-page .btn-wrapper {flex-direction: column;}
+}
